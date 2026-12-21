@@ -1,0 +1,23 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "seed": "pnpm --filter @twiggy/api seed",
+    "eval": "tsx evals/run.ts"
+  },
+  "devDependencies": {
+    "@ai-sdk/google": "^1.2.22",
+    "@ai-sdk/groq": "^1.2.9",
+    "@ai-sdk/openai": "^1.3.24",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@twiggy/shared": "workspace:*",
+    "ai": "^4.3.19",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
